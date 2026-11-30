@@ -20,6 +20,7 @@
   "death.attack.starfall_explosion.player": "%s was crushed by a meteorite whilst fighting %s",
   "death.attack.snare": "%s didn't watch their step",
   "death.attack.snare.player": "%s didn't watch their step whilst fighting %s",
+  "map.amethyst_battlements": "Amethyst Battlements",
   "map.black_orb": "Black Orb",
   "map.boxbocks": "Boxbocks",
   "map.boxing_arena": "Boxing Arena",
