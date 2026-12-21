@@ -4,7 +4,7 @@
     },
     "passes": [
         {
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "fragment_shader": "ccdm:post/distortion",
             "inputs": [
                 {
@@ -18,7 +18,7 @@
             }
         },
         {
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "fragment_shader": "minecraft:post/blit",
             "inputs": [
                 {
